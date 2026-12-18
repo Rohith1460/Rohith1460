@@ -24,7 +24,7 @@
   <a href="https://github.com/Rohith1460/shipitt"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohith1460&repo=shipitt&hide_border=true&bg_color=0d1117&title_color=c9d1d9&icon_color=3fb950&text_color=8b949e" alt="shipitt" /></a>
 </p>
 
-### ■ activity <sub><code>git shortlog -sn</code></sub>
+### ■ activity 
 
 <p align="center">
   <img src="./assets/contributions.svg" alt="Commit activity" width="100%" />
