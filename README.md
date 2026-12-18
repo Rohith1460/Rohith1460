@@ -16,18 +16,18 @@
   <img src="./assets/about-gitlog.svg" alt="about: building Business OS, shipped Echo, learned LangGraph and RAG, Google x Kaggle AI Agents Intensive, WhatsApp ordering agent, B.Tech CSE at LPU" width="100%" />
 </p>
 
-<table>
-<tr>
-<td width="50%"><img src="./assets/star-trails.jpg" alt="Working under star trails" width="100%" /></td>
-<td width="50%"><img src="./assets/blue-city.jpg" alt="Walking between blue towers" width="100%" /></td>
-</tr>
-</table>
+### ■ projects <sub><code>ls ~/repos</code></sub>
 
 <p align="center">
-  <img src="./assets/hands.png" alt="Two hands reaching, drawn in characters" width="100%" />
+  <a href="https://github.com/Rohith1460/echo-dictation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohith1460&repo=echo-dictation&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=7fa7c9&text_color=9fb0bf" alt="echo-dictation" /></a>
+  <a href="https://github.com/Rohith1460/shipitt"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohith1460&repo=shipitt&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=7fa7c9&text_color=9fb0bf" alt="shipitt" /></a>
 </p>
 
 ### ■ activity <sub><code>git shortlog -sn</code></sub>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/7fa7c9/Rohith1460" alt="Commit activity" width="100%" />
+</p>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith1460&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9fb0bf&card_width=320" alt="Top languages" />
