@@ -16,57 +16,12 @@
   <img src="./assets/about-gitlog.svg" alt="about: building Business OS, shipped Echo, learned LangGraph and RAG, Google x Kaggle AI Agents Intensive, WhatsApp ordering agent, B.Tech CSE at LPU" width="100%" />
 </p>
 
-### ■ whoami
-
 <table>
 <tr>
-<td width="58%" valign="top">
-
-```js
-const rohith = {
-  role:     "AI & automation developer, solo founder",
-  base:     "India",
-  studying: "B.Tech CSE @ LPU (class of 2028)",
-
-  building: [
-    "Business OS: POS, store, GST and finance for small sellers",
-    "Echo: private, on-device voice typing (Whisper)",
-  ],
-  agency:   "n8n + LLM agents that run small businesses",
-
-  stack: {
-    ai:   ["Claude", "MCP", "Whisper", "Ollama", "Groq"],
-    web:  ["React", "TypeScript", "Node", "FastAPI"],
-    data: ["Supabase", "Postgres", "MongoDB"],
-  },
-
-  howIWork: "plan, write tests, let agents build, review every line",
-  openTo:   "AI automation / forward-deployed AI roles",
-};
-```
-
-</td>
-<td width="42%" valign="top" align="center">
-  <img src="./assets/portrait.png" alt="Dot matrix portrait" width="100%" />
-</td>
+<td width="50%"><img src="./assets/star-trails.jpg" alt="Working under star trails" width="100%" /></td>
+<td width="50%"><img src="./assets/blue-city.jpg" alt="Walking between blue towers" width="100%" /></td>
 </tr>
 </table>
-
-### ■ stack <sub><code>ls ~/stack</code></sub>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,rust,react,nodejs,express,fastapi,tailwind,supabase,postgres,mongodb,git,github,githubactions,vercel,cloudflare,figma,pytorch&perline=10&theme=dark" alt="Tech stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=d4a95f" alt="Claude" />
-  <img src="https://img.shields.io/badge/MCP-0d1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=c9d1d9" alt="MCP" />
-  <img src="https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=ea4b71" alt="n8n" />
-  <img src="https://img.shields.io/badge/Whisper-0d1117?style=for-the-badge&logo=openai&logoColor=c9d1d9" alt="Whisper" />
-  <img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=c9d1d9" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logoColor=c9d1d9" alt="Groq" />
-  <img src="https://img.shields.io/badge/Sentry-0d1117?style=for-the-badge&logo=sentry&logoColor=c9d1d9" alt="Sentry" />
-</p>
 
 <p align="center">
   <img src="./assets/hands.png" alt="Two hands reaching, drawn in characters" width="100%" />
@@ -78,7 +33,3 @@ const rohith = {
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith1460&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9fb0bf&card_width=320" alt="Top languages" />
   <img height="170" src="https://streak-stats.demolab.com?user=Rohith1460&hide_border=true&background=0d1117&ring=7fa7c9&fire=d4a95f&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=9cc3e4&sideLabels=9fb0bf&dates=6e7c8a&stroke=1f2a36" alt="GitHub streak" />
 </p>
-
-<br />
-
-<p align="center"><sub>Banner photo by Saptashwa Mandal on Pexels · art in this README is original</sub></p>
