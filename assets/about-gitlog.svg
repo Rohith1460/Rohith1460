@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="316" viewBox="0 0 880 316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
-<rect x="0.5" y="0.5" width="879" height="315" rx="10" fill="#0d1117" stroke="#1f2a36"/>
-<rect x="24" y="22" width="10" height="10" rx="2" fill="#7fa7c9"/>
-<text x="44" y="32" font-size="15" font-weight="700" fill="#e6edf3">about</text>
-<text x="102" y="32" font-size="13" fill="#6e7c8a">git log --graph --oneline</text>
-<line x1="40" y1="70" x2="40" y2="270" stroke="#3b5873" stroke-width="2"/>
-<circle cx="40" cy="70" r="6" fill="#0d1117" stroke="#9cc3e4" stroke-width="2.5"/>
-<text x="60" y="75" font-size="13.5"><tspan fill="#d4a95f">a1f3c9e</tspan> <tspan fill="#8b949e">(</tspan><tspan fill="#9cc3e4" font-weight="700">HEAD</tspan><tspan fill="#8b949e"> -&gt; </tspan><tspan fill="#7ee0a0" font-weight="700">main</tspan><tspan fill="#8b949e">)</tspan> <tspan fill="#c9d1d9">founder: building a commerce platform for India's small sellers</tspan></text>
-<text x="856" y="75" font-size="12" fill="#6e7c8a" text-anchor="end">now</text>
-<circle cx="40" cy="110" r="5" fill="#7fa7c9"/>
-<text x="60" y="115" font-size="13.5"><tspan fill="#d4a95f">7b2e0d4</tspan> <tspan fill="#c9d1d9">shipped Echo, private voice typing: Whisper + cleanup, WER 0.36 to 0.15</tspan></text>
-<text x="856" y="115" font-size="12" fill="#6e7c8a" text-anchor="end">Nov 2026</text>
-<circle cx="40" cy="150" r="5" fill="#7fa7c9"/>
-<text x="60" y="155" font-size="13.5"><tspan fill="#d4a95f">4c8a51f</tspan> <tspan fill="#c9d1d9">learned multi-agent orchestration (LangGraph) and RAG in Python</tspan></text>
-<text x="856" y="155" font-size="12" fill="#6e7c8a" text-anchor="end">May 2026</text>
-<circle cx="40" cy="190" r="5" fill="#7fa7c9"/>
-<text x="60" y="195" font-size="13.5"><tspan fill="#d4a95f">e09d7a2</tspan> <tspan fill="#c9d1d9">finished Google x Kaggle 5-Day AI Agents Intensive, capstone shipped</tspan></text>
-<text x="856" y="195" font-size="12" fill="#6e7c8a" text-anchor="end">Nov 2025</text>
-<circle cx="40" cy="230" r="5" fill="#7fa7c9"/>
-<text x="60" y="235" font-size="13.5"><tspan fill="#d4a95f">3fd61b8</tspan> <tspan fill="#c9d1d9">built an agentic WhatsApp ordering bot for restaurants (n8n + LLMs)</tspan></text>
-<text x="856" y="235" font-size="12" fill="#6e7c8a" text-anchor="end">Mar 2025</text>
-<circle cx="40" cy="270" r="5" fill="#7fa7c9"/>
-<text x="60" y="275" font-size="13.5"><tspan fill="#d4a95f">0d2a9c1</tspan> <tspan fill="#c9d1d9">init: B.Tech CSE at LPU, started building with AI</tspan></text>
-<text x="856" y="275" font-size="12" fill="#6e7c8a" text-anchor="end">2024</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<rect x="0.5" y="0.5" width="879" height="229" rx="10" fill="#0d1117" stroke="#21262d"/>
+<rect x="24" y="18" width="10" height="10" rx="2" fill="#238636"/>
+<text x="44" y="28" font-size="15" font-weight="700" fill="#c9d1d9">about</text>
+<text x="102" y="28" font-size="13" fill="#6e7681">git log --graph --oneline</text>
+<line x1="40" y1="56" x2="40" y2="201" stroke="#30363d" stroke-width="2"/>
+<circle cx="40" cy="56" r="6" fill="#0d1117" stroke="#3fb950" stroke-width="2.5"/>
+<text x="60" y="61" font-size="13"><tspan fill="#d29922">a1f3c9e</tspan> <tspan fill="#8b949e">(</tspan><tspan fill="#58a6ff" font-weight="700">HEAD</tspan><tspan fill="#8b949e"> -&gt; </tspan><tspan fill="#3fb950" font-weight="700">main</tspan><tspan fill="#8b949e">)</tspan> <tspan fill="#adbac7">founder: building a commerce platform, POS to storefront to finance</tspan></text>
+<text x="856" y="61" font-size="12" fill="#6e7681" text-anchor="end">now</text>
+<circle cx="40" cy="85" r="4.5" fill="#238636"/>
+<text x="60" y="90" font-size="13"><tspan fill="#d29922">7b2e0d4</tspan> <tspan fill="#adbac7">shipped Echo, private voice typing: Whisper + cleanup, WER 0.36 to 0.15</tspan></text>
+<text x="856" y="90" font-size="12" fill="#6e7681" text-anchor="end">Nov 2026</text>
+<circle cx="40" cy="114" r="4.5" fill="#238636"/>
+<text x="60" y="119" font-size="13"><tspan fill="#d29922">4c8a51f</tspan> <tspan fill="#adbac7">learned multi-agent orchestration (LangGraph) and RAG in Python</tspan></text>
+<text x="856" y="119" font-size="12" fill="#6e7681" text-anchor="end">May 2026</text>
+<circle cx="40" cy="143" r="4.5" fill="#238636"/>
+<text x="60" y="148" font-size="13"><tspan fill="#d29922">e09d7a2</tspan> <tspan fill="#adbac7">finished Google x Kaggle 5-Day AI Agents Intensive, capstone shipped</tspan></text>
+<text x="856" y="148" font-size="12" fill="#6e7681" text-anchor="end">Nov 2025</text>
+<circle cx="40" cy="172" r="4.5" fill="#238636"/>
+<text x="60" y="177" font-size="13"><tspan fill="#d29922">3fd61b8</tspan> <tspan fill="#adbac7">built an agentic WhatsApp ordering bot for restaurants (n8n + LLMs)</tspan></text>
+<text x="856" y="177" font-size="12" fill="#6e7681" text-anchor="end">Mar 2025</text>
+<circle cx="40" cy="201" r="4.5" fill="#238636"/>
+<text x="60" y="206" font-size="13"><tspan fill="#d29922">0d2a9c1</tspan> <tspan fill="#adbac7">init: B.Tech CSE at LPU, started building with AI</tspan></text>
+<text x="856" y="206" font-size="12" fill="#6e7681" text-anchor="end">2024</text>
 </svg>
