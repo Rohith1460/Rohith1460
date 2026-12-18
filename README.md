@@ -17,7 +17,7 @@
   <img src="./assets/about-gitlog.svg" alt="about: founder building a commerce platform (POS, storefront, finance), shipped Echo, learned LangGraph and RAG, Google x Kaggle AI Agents Intensive, WhatsApp ordering agent, B.Tech CSE at LPU" width="100%" />
 </p>
 
-### ■ projects <sub><code></code></sub>
+### ■ projects
 
 <p align="center">
   <a href="https://github.com/Rohith1460/echo-dictation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohith1460&repo=echo-dictation&hide_border=true&bg_color=0d1117&title_color=c9d1d9&icon_color=3fb950&text_color=8b949e" alt="echo-dictation" /></a>
