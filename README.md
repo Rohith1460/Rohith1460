@@ -75,16 +75,8 @@ const rohith = {
 ### ■ activity <sub><code>git shortlog -sn</code></sub>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohith1460&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=7fa7c9&text_color=9fb0bf&ring_color=7fa7c9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith1460&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9fb0bf" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rohith1460&hide_border=true&background=0d1117&ring=7fa7c9&fire=d4a95f&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=9cc3e4&sideLabels=9fb0bf&dates=6e7c8a&stroke=1f2a36" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohith1460&bg_color=0d1117&color=9fb0bf&line=7fa7c9&point=e6edf3&area=true&area_color=7fa7c9&hide_border=true&title_color=e6edf3" alt="Contribution graph" width="100%" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith1460&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9fb0bf&card_width=320" alt="Top languages" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Rohith1460&hide_border=true&background=0d1117&ring=7fa7c9&fire=d4a95f&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=9cc3e4&sideLabels=9fb0bf&dates=6e7c8a&stroke=1f2a36" alt="GitHub streak" />
 </p>
 
 <br />
