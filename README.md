@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohith-pemmasani"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=3fb950" alt="LinkedIn" /></a>
-  <a href="https://github.com/Rohith1460?tab=repositories"><img src="https://img.shields.io/badge/Projects-161b22?style=for-the-badge&logo=github&logoColor=3fb950" alt="Projects" /></a>
-  <img src="https://img.shields.io/badge/Open_to-AI_automation_internships-0d1117?style=for-the-badge&labelColor=161b22&color=238636" alt="Open to AI automation internships" />
-  <img src="https://komarev.com/ghpvc/?username=Rohith1460&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/rohith-pemmasani"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=c9d1d9" alt="LinkedIn" /></a>
+  <a href="https://github.com/Rohith1460?tab=repositories"><img src="https://img.shields.io/badge/Projects-161b22?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="Projects" /></a>
+  <img src="https://img.shields.io/badge/Open_to-AI_automation_internships-0d1117?style=for-the-badge&labelColor=161b22&color=21262d" alt="Open to AI automation internships" />
+  <img src="https://komarev.com/ghpvc/?username=Rohith1460&style=for-the-badge&color=21262d&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <br />
