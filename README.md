@@ -13,7 +13,7 @@
 <br />
 
 <p align="center">
-  <img src="./assets/about-gitlog.svg" alt="about: building Business OS, shipped Echo, learned LangGraph and RAG, Google x Kaggle AI Agents Intensive, WhatsApp ordering agent, B.Tech CSE at LPU" width="100%" />
+  <img src="./assets/about-gitlog.svg" alt="about: founder building a commerce platform, shipped Echo, learned LangGraph and RAG, Google x Kaggle AI Agents Intensive, WhatsApp ordering agent, B.Tech CSE at LPU" width="100%" />
 </p>
 
 ### ■ projects <sub><code>ls ~/repos</code></sub>
